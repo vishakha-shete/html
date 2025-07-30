@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registration yourself</title>
+</head>
+<body>
+    <h1>registration form</h1>
+    <form>
+        <label>first name: <input type="text" name="firstname" placeholder="firstname" required></label>
+        <label>last name: <input type="text" name="lastname" placeholder="lastname" required></label><br><br>
+        <label>male: <input type="radio" name="gender" value="male"></label>
+        <label>female: <input type="radio" name="gender" value="female"></label><br><br>
+        <label>emaill: <input type="email" name="email" placeholder="youremail" required></label>
+        <label>password: <input type="password" name="password" placeholder="your password" pattern=".{5,10}" required title= "plese enter password of length 5 to 10" ></label><br><br>
+        <label for="">birthday</label><br><br>
+        <select name="month" id="birthday"><br>
+            <option>month</option>
+            <option>jan</option>
+            <option>feb</option>
+            <option>march</option>
+            <option>april</option>
+            <option>may</option>
+            <option>june</option>
+            <option>july</option>
+            <option>august</option>
+            <option>suptember</option>
+            <option>october</option>
+            <option>november</option>
+            <option>december</option>
+        </select>
+        <select id="birthday" name="year">
+            <option>year</option>
+            <option>2000</option>
+            <option >2001</option>
+            <option >2002</option>
+            <option >2003</option>
+            <option >2005</option>
+            <option >2006</option>
+            <option >2007</option>
+            <option >2008</option>
+            <option >2009</option>
+        </select>
+        <select name="date" id="birthday">
+            <option>day</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+            <option>11</option>
+            <option>12</option>
+        </select><br><br>
+        <label>i agree to the terms and conditions
+            <input type="checkbox" name="check">
+        </label><br><br>
+        <input type="submit" name="submit">
+    </form>
+</body>
+</html>
